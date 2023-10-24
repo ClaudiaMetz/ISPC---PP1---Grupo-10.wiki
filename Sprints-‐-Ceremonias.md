@@ -5,6 +5,14 @@ _Por motivos laborales y personales individuales, el equipo no puede coordinar u
 * Leída de requerimientos del Sprint.
 * Asignación de Scrum Master. 
 * Creación de Trello y Colab.
-* Creación del proyecto.
+* Se define Data Set.
+
+## 11 de Octubre:
+
+* Asignación de tareas.
+* 
+* 
+* 
+
 
 
