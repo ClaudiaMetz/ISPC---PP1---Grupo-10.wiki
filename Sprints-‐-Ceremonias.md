@@ -10,9 +10,11 @@ _Por motivos laborales y personales individuales, el equipo no puede coordinar u
 ## 11 de Octubre:
 
 * Asignación de tareas.
-* 
-* 
-* 
+* Revisión Data Set
+* Definir funciones en Colab
+* Revisión Tarjetas Trello
 
+
+![](C:\Users\horac\OneDrive\Documentos)
 
 
