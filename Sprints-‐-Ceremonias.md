@@ -26,6 +26,7 @@ _Por motivos laborales y personales individuales, el equipo no puede coordinar u
 
 ![image](https://github.com/ClaudiaMetz/ISPC---PP1---Grupo-10/assets/107326897/90a3290d-d720-4f1c-8984-2385f6128dce)
 ![image](https://github.com/ClaudiaMetz/ISPC---PP1---Grupo-10/assets/107326897/c52f568e-062d-4a4e-8935-f51de9ca65e0)
+![image](https://github.com/ClaudiaMetz/ISPC---PP1---Grupo-10/assets/107326897/d2f2e0dc-6316-4b91-8d40-f0070ecd2bf8)
 
 
 
