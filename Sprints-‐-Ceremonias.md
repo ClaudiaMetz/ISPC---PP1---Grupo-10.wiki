@@ -20,7 +20,7 @@ _Por motivos laborales y personales individuales, el equipo no puede coordinar u
 ## 25 de Octubre:
 
 * 
-* 
+* Tarjetas Trello
 * Función Regresión Logística en Colab 
 * Definiciones para producción de Video Presentación 
 
